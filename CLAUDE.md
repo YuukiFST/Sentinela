@@ -26,7 +26,7 @@ This is the part that's easy to get wrong, so read it before touching
    text with a trailing period (Signal). The text follows the phone's
    language (`"Esta mensagem foi apagada"` on pt-BR), so
    `String.isDeletionNotice()` matches a set of localized notices; add the
-   language there, with a row in `NotificationTextTest`, before relying on it.
+   language there before relying on it.
    When that happens, `NLService.flagDeleted()` marks the stored message
    with the notice's MessagingStyle send time `isDeleted = true` (falling
    back to the chat's most recent message) instead of saving the notice as
@@ -112,6 +112,12 @@ depends on — see above.
   actually show the "message deleted" alert. Requested once from
   `MainActivity` on launch; it's a soft ask (no gating), since the
   recover-and-store flow works without it.
+
+## Tests
+
+No unit tests and no TDD: don't add `app/src/test`, `testImplementation`
+dependencies or a `testDebugUnitTest` CI step. The CI build
+(`assembleDebug`) is the check.
 
 ## Build
 
