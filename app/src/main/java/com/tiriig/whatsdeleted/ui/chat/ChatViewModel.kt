@@ -127,8 +127,8 @@ class ChatViewModel @Inject constructor(
     }
 
     /**
-     * Deletes [keys] and, with [ignore], stops saving them too ("Bloquear").
-     * A conversation locked since it was selected is skipped.
+     * Deletes [keys], favorites kept, and with [ignore] stops saving them too
+     * ("Bloquear"). A conversation locked since it was selected is skipped.
      */
     fun deleteConversations(keys: List<ChatKey>, ignore: Boolean) {
         exitSelection()
@@ -163,14 +163,6 @@ class ChatViewModel @Inject constructor(
     fun setFavorite(id: String, favorite: Boolean) {
         viewModelScope.launch {
             repository.setFavorite(id, favorite)
-        }
-    }
-
-    /** [ignore] also stops saving anything new from this contact. Favorites stay. */
-    fun deleteConversation(user: String, app: String, ignore: Boolean) {
-        viewModelScope.launch {
-            if (ignore) repository.setSaveMessages(user, app, false)
-            repository.deleteConversation(user, app)
         }
     }
 }
