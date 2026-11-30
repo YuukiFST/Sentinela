@@ -2,8 +2,18 @@
 <ripple xmlns:android="http://schemas.android.com/apk/res/android"
     android:color="@color/ripple">
     <item android:id="@android:id/background">
-        <shape>
-            <solid android:color="@color/chat_list" />
-        </shape>
+        <!-- Activated = selected chat list row. -->
+        <selector>
+            <item android:state_activated="true">
+                <shape>
+                    <solid android:color="@color/chat_selected" />
+                </shape>
+            </item>
+            <item>
+                <shape>
+                    <solid android:color="@color/chat_list" />
+                </shape>
+            </item>
+        </selector>
     </item>
 </ripple>

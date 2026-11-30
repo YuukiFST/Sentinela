@@ -1,12 +1,43 @@
 <?xml version="1.0" encoding="utf-8"?>
 <menu xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto">
-    <item
-        android:id="@+id/action_allowlist"
-        android:title="@string/allowlist_title"
-        app:showAsAction="never" />
-    <item
-        android:id="@+id/action_ignored"
-        android:title="@string/ignored_title"
-        app:showAsAction="never" />
+    <group android:id="@+id/group_browse">
+        <item
+            android:id="@+id/action_allowlist"
+            android:title="@string/allowlist_title"
+            app:showAsAction="never" />
+        <item
+            android:id="@+id/action_ignored"
+            android:title="@string/ignored_title"
+            app:showAsAction="never" />
+    </group>
+    <!-- Shown only while conversations are being selected (long-press). -->
+    <group
+        android:id="@+id/group_selection"
+        android:visible="false">
+        <item
+            android:id="@+id/action_select_all"
+            android:icon="@drawable/ic_select_all_24"
+            android:title="@string/select_all"
+            app:iconTint="@color/white_only"
+            app:showAsAction="ifRoom" />
+        <item
+            android:id="@+id/action_lock_selected"
+            android:icon="@drawable/ic_lock_24"
+            android:title="@string/lock_selected"
+            app:iconTint="@color/white_only"
+            app:showAsAction="ifRoom" />
+        <item
+            android:id="@+id/action_delete_selected"
+            android:icon="@drawable/ic_delete_24"
+            android:title="@string/delete_chat"
+            app:iconTint="@color/white_only"
+            app:showAsAction="ifRoom" />
+        <item
+            android:id="@+id/action_block_selected"
+            android:icon="@drawable/ic_block_24"
+            android:title="@string/block"
+            app:iconTint="@color/white_only"
+            app:showAsAction="ifRoom" />
+    </group>
 </menu>

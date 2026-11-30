@@ -216,6 +216,16 @@ class ChatRepository @Inject constructor(
         updateContact(user, app) { it.copy(saveMessages = save) }
     }
 
+    suspend fun isLocked(user: String, app: String): Boolean {
+        return withContext(Dispatchers.IO) {
+            database.allowedContactDao().get(user, app)?.locked ?: false
+        }
+    }
+
+    suspend fun setLocked(user: String, app: String, locked: Boolean) {
+        updateContact(user, app) { it.copy(locked = locked) }
+    }
+
     // Read-modify-write so flipping one switch keeps the other one's value.
     private suspend fun updateContact(user: String, app: String, change: (AllowedContact) -> AllowedContact) {
         withContext(Dispatchers.IO) {

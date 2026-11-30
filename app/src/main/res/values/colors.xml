@@ -25,4 +25,5 @@
     <color name="toolbar">#075E54</color>
     <color name="ripple">#CEEDECEC</color>
     <color name="chat_list">#FFFFFFFF</color>
+    <color name="chat_selected">#D3EEE6</color>
 </resources>

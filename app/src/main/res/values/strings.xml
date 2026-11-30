@@ -20,10 +20,7 @@
     <string name="allowlist_sub">Mensagens: desligue para ignorar o contato (nada é salvo). Mídia: desligue para não guardar fotos, vídeos e áudios nem alertar quando ele apagar mensagem. Para excluir uma conversa já salva, toque e segure nela na tela inicial.</string>
     <string name="switch_messages">Mensagens</string>
     <string name="switch_media">Mídia</string>
-    <string name="delete_chat_title">Excluir conversa com %1$s?</string>
-    <string name="delete_chat_body">Apaga as mensagens e mídias salvas desta conversa, exceto as favoritas. Se o contato mandar mensagem de novo, ela volta a aparecer, a menos que você escolha ignorar.</string>
     <string name="delete_chat">Excluir</string>
-    <string name="delete_chat_and_ignore">Excluir e ignorar</string>
     <string name="open_video">▶ Abrir vídeo</string>
     <string name="play_audio">▶ Ouvir áudio</string>
     <string name="media_no_viewer">Nenhum app para abrir esta mídia</string>
@@ -43,6 +40,31 @@
     <string name="ignored_title">Contatos ignorados</string>
     <string name="ignored_sub">Contatos que você mandou ignorar. Ligue \"Mensagens\" para voltar a salvar o que eles mandarem.</string>
     <string name="ignored_empty">Nenhum contato ignorado</string>
-    <string name="contact_ignored">%1$s ignorado. Para voltar a salvar, use o menu > Contatos ignorados.</string>
     <string name="stop_ignoring">Desfazer</string>
+    <string name="select_all">Selecionar todas</string>
+    <string name="lock_selected">Travar</string>
+    <string name="block">Bloquear</string>
+    <string name="cancel_selection">Cancelar seleção</string>
+    <string name="lock_chat">Travar conversa</string>
+    <string name="unlock_chat">Destravar conversa</string>
+    <string name="chat_locked_hint">Conversa travada: toque no cadeado para destravar</string>
+    <string name="nothing_selected">Nenhuma conversa selecionada</string>
+    <string name="delete_selected_body">Apaga as mensagens e mídias salvas, exceto as favoritas. Conversas travadas não são afetadas. Se o contato mandar mensagem de novo, a conversa volta a aparecer.</string>
+    <string name="block_selected_body">Apaga as mensagens e mídias salvas, exceto as favoritas, e para de salvar o que esses contatos mandarem. Conversas travadas não são afetadas. Para desfazer, use o menu > Contatos ignorados.</string>
+    <plurals name="selection_count">
+        <item quantity="one">%d selecionada</item>
+        <item quantity="other">%d selecionadas</item>
+    </plurals>
+    <plurals name="delete_selected_title">
+        <item quantity="one">Excluir %d conversa?</item>
+        <item quantity="other">Excluir %d conversas?</item>
+    </plurals>
+    <plurals name="block_selected_title">
+        <item quantity="one">Bloquear %d conversa?</item>
+        <item quantity="other">Bloquear %d conversas?</item>
+    </plurals>
+    <plurals name="blocked_count">
+        <item quantity="one">%d contato bloqueado. Para voltar a salvar, use o menu > Contatos ignorados.</item>
+        <item quantity="other">%d contatos bloqueados. Para voltar a salvar, use o menu > Contatos ignorados.</item>
+    </plurals>
 </resources>

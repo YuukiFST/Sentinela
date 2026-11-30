@@ -12,5 +12,6 @@
     <color name="deleted_message">#614545</color>
     <color name="toolbar">#1f2c34</color>
     <color name="chat_list">#131c23</color>
+    <color name="chat_selected">#1F3D36</color>
     <color name="ripple">#3C3C3C</color>
 </resources>

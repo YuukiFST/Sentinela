@@ -67,7 +67,8 @@ ui/
   main/        SplashActivity (routes to intro or main), MainActivity (nav host + service bootstrap)
   intro/       First-run AppIntro flow, ends with the notification-access permission slide
   chat/        ChatViewModel shared by list + detail
-  chat/list/   Chat list screen (grouped by conversation)
+  chat/list/   Chat list screen (grouped by conversation); long-press multi-select
+               with bulk delete/block, and per-conversation locks select-all skips
   chat/detail/ Single conversation, messages grouped by date
 utility/       Extension functions, Constants-free — no dead sample data, keep it that way
 ```
@@ -88,7 +89,7 @@ utility/       Extension functions, Constants-free — no dead sample data, keep
 
 ## Database
 
-Room, entities `Chat` (table `chat`) and `AllowedContact`, currently at schema version 7
+Room, entities `Chat` (table `chat`) and `AllowedContact`, currently at schema version 8
 (`app/schemas/`, `exportSchema = true`). `MIGRATION_2_3` is a manual
 migration (table rename/rebuild); `AutoMigration(from = 2, to = 3)` is also
 declared in `@Database` — if you add a new migration, follow the existing

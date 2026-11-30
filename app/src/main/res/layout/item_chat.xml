@@ -79,4 +79,19 @@
         app:layout_constraintTop_toBottomOf="@id/last_message"
         tools:text="WhatsApp" />
 
+    <!-- Invisible, not gone, when hidden: rows keep one height in and out of selection. -->
+    <ImageView
+        android:id="@+id/lockBtn"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="@string/lock_chat"
+        android:padding="6dp"
+        android:src="@drawable/ic_lock_open_24"
+        android:visibility="invisible"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/last_message"
+        tools:src="@drawable/ic_lock_24"
+        tools:visibility="visible" />
+
 </androidx.constraintlayout.widget.ConstraintLayout>

@@ -66,3 +66,10 @@ val MIGRATION_6_7 = object : Migration(6, 7) {
         db.execSQL("ALTER TABLE Chat ADD COLUMN isFavorite INTEGER NOT NULL DEFAULT 0")
     }
 }
+
+val MIGRATION_7_8 = object : Migration(7, 8) {
+    override fun migrate(db: SupportSQLiteDatabase) {
+        // Locked conversations stay out of the chat list's selection and bulk delete/block.
+        db.execSQL("ALTER TABLE allowed_contact ADD COLUMN locked INTEGER NOT NULL DEFAULT 0")
+    }
+}
